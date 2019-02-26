@@ -2,7 +2,7 @@
 
 | 描述             | url              | 参数              | 方式   | 返回 |
 | ---------------- | ---------------- | ----------------- | ------ | ---- |
-|     获得考题   |/questions/{id}|  id                 |get     |     |
+|     添加考试   |/exam|  name subjectId examTypeId subscribe |post|     |
 |     添加考题   |/questions     |   question             |post    |      |
 |     修改考题   |/questions/    |question              |put     |      |
 |     删除考题   |/questions/{id}| id                |delect  |      |
