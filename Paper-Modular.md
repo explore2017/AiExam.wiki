@@ -15,5 +15,5 @@
 | 根据考卷Id获取题目| /paper/details/{paperId}  |    paperId   | get    |      |
 | 修改试卷题目   |/parer/details/{paperId} |paperId,paperCompose|put     |      | 
 |    删除考卷题目   |/parer/details/{paperId}   | paperId       |delect  |      | 
-|   自动生成试卷题目  |/parer/auto/{paperId}| paperId,questionTypeId,quantity,singeScore,subjectId,keyPoint| post   |       
+      
 
